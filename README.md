@@ -18,8 +18,7 @@ We use recoloring paths to prove the following bound on the list
 chromatic number of an $n$-vertex graph $G$:
 
 $$
-\operatorname{ch}(G)
-\leq \frac{\Delta(G)+\omega(G)}{2}+O(n^{2/3}).
+\mathrm{ch}(G) \leq \frac{\Delta(G)+\omega(G)}{2}+O(n^{2/3}).
 $$
 
 The error term is uniform over all such graphs. Starting from a
