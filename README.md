@@ -59,6 +59,4 @@ is planned for submission to arXiv.
 
 ## Feedback
 
-We welcome comments, suggestions, corrections, and
-mathematical discussions. Please feel free to contact
-the authors by email or via GitHub Issues.
+We welcome comments, corrections, and independent checks of the proofs. Please contact the authors by email or open a [GitHub issue](https://github.com/SuyunJiang/Reed-Coloring-Conjecture/issues).
